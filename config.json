@@ -1,0 +1,8 @@
+{
+  "ear_threshold": 0.21,
+  "mar_threshold": 0.7,
+  "telegram": {
+    "enabled": true,
+    "cooldown_sec": 15
+  }
+}

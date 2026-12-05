@@ -1,0 +1,18 @@
+C:\Users\ranje\drowsy_env\Scripts\activate.bat
+
+
+cd C:\Users\ranje\drowsy_env\Scripts
+activate.bat
+
+cd C:\Users\ranje\Downloads\dr_fixed_v4\dr
+python app.py
+
+
+py -m streamlit run dashboard.py
+
+
+
+python app.py
+
+
+python app.py --driver-id D001
